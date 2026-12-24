@@ -1,0 +1,26 @@
+{
+  "name": "another-waste-card-ha",
+  "version": "0.1.0",
+  "description": "Modular Home Assistant Lovelace card for waste collection calendars with vector SVG bins, customizable colors, and 4 combinable views.",
+  "main": "another-waste-card-ha.js",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --format=esm --minify --outfile=another-waste-card-ha.js",
+    "dev": "esbuild src/index.ts --bundle --format=esm --sourcemap --watch --outfile=another-waste-card-ha.js",
+    "typecheck": "tsc --noEmit",
+    "test": "esbuild tests/waste-logic.test.ts --bundle --format=esm --platform=node --outfile=.test-bundle.mjs && node --test .test-bundle.mjs && rm -f .test-bundle.mjs",
+    "check": "npm run typecheck && npm run build && npm test"
+  },
+  "keywords": [
+    "home-assistant",
+    "lovelace",
+    "hacs",
+    "waste-collection",
+    "raccolta-differenziata"
+  ],
+  "author": "emanuelebiondi",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2"
+  }
+}
