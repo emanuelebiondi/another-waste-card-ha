@@ -55,7 +55,7 @@ if (!win.customBadges.some((b) => b.type === "another-waste-badge")) {
 }
 
 console.info(
-  "%c ANOTHER-WASTE-CARD %c v0.1.0 ",
+  "%c ANOTHER-WASTE-CARD %c v0.1.1 ",
   "color: white; background: #16A34A; font-weight: 700; border-radius: 4px 0 0 4px; padding: 2px 6px;",
   "color: #eef1f6; background: #1c1f26; font-weight: 600; border-radius: 0 4px 4px 0; padding: 2px 6px;"
 );

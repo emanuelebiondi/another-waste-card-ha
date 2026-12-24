@@ -1,6 +1,6 @@
 {
   "name": "another-waste-card-ha",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Modular Home Assistant Lovelace card for waste collection calendars with vector SVG bins, customizable colors, and 4 combinable views.",
   "main": "another-waste-card-ha.js",
   "scripts": {
