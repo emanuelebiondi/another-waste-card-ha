@@ -15,6 +15,7 @@ import {
 import { deriveBinPalette } from "./colors.js";
 import { DEFAULT_SECTIONS, resolveWasteTypes } from "./defaults.js";
 import { CARD_STYLES } from "./styles.js";
+import { escapeHtml, getEntitiesFromConfig } from "./utils.js";
 import type {
   CalendarEvent,
   HomeAssistant,
@@ -23,26 +24,6 @@ import type {
   WasteCardConfig,
   WasteTypeConfig
 } from "./types.js";
-
-function escapeHtml(value: string): string {
-  return value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
-
-function getEntitiesFromConfig(config: WasteCardConfig): string[] {
-  const list: string[] = [];
-  if (config.entity) list.push(config.entity);
-  if (Array.isArray(config.entities)) {
-    for (const e of config.entities) {
-      if (e && !list.includes(e)) list.push(e);
-    }
-  }
-  return list;
-}
 
 export class AnotherWasteCard extends HTMLElement {
   private _config!: WasteCardConfig;

@@ -49,6 +49,19 @@ waste_types:
 
 Oppure puoi gestire tutte le frazioni, le parole chiave, gli emblemi SVG (`leaf`, `recycle`, `paper`, `bottle`, `trash`, `baby`, `sprout`) e i testi *"Cosa ci va?"* direttamente dall'**Editor Visuale** della card.
 
+## Badge per la barra superiore (`custom:another-waste-badge`)
+
+Lo stesso pacchetto HACS include anche il badge `custom:another-waste-badge` da inserire nella sezione `badges:` in cima alle viste della dashboard (compatibile con lo stile pill/chip di Home Assistant):
+
+```yaml
+badges:
+  - type: custom:another-waste-badge
+    entity: calendar.latina_abc_azienda_beni_comuni_di_latina
+    variant: capsule   # capsule | minimal | timeline
+    evening_cutoff: "18:00"
+    navigation_path: /lovelace/1
+```
+
 ## Sviluppo locale
 
 ```bash

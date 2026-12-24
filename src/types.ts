@@ -35,6 +35,21 @@ export interface WasteCardConfig {
   waste_types?: WasteTypeConfig[];
 }
 
+export type BadgeVariant = "capsule" | "minimal" | "timeline";
+
+export interface WasteBadgeConfig {
+  type: string;
+  entity?: string;
+  entities?: string[];
+  variant?: BadgeVariant;
+  max_items?: number;
+  evening_cutoff?: string;
+  show_unmatched?: boolean;
+  override_defaults?: boolean;
+  waste_types?: WasteTypeConfig[];
+  navigation_path?: string;
+}
+
 export interface CalendarEvent {
   start: {
     date?: string;

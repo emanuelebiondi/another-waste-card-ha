@@ -68,11 +68,13 @@
 <body>
   <div class="toolbar">
     <div>
-      <strong>Demo locale · Another Waste Card</strong>
-      <span style="color:var(--secondary-text-color); font-size:13px; margin-left:8px">Card + Visual Editor sincronizzati</span>
+      <strong>Demo locale · Another Waste Card & Badge</strong>
+      <span style="color:var(--secondary-text-color); font-size:13px; margin-left:8px">Card + Badge + Editor sincronizzati</span>
     </div>
     <button id="theme-toggle">Cambia Tema (Scuro / Chiaro)</button>
   </div>
+
+  <div id="badge-bar" style="max-width:1200px; margin:0 auto 18px; display:flex; justify-content:center; gap:12px; flex-wrap:wrap"></div>
 
   <div class="layout">
     <div id="card-slot"></div>
@@ -137,16 +139,30 @@
     const card = document.createElement("another-waste-card");
     const editor = document.createElement("another-waste-card-editor");
 
+    const badgeCapsule = document.createElement("another-waste-badge");
+    const badgeMinimal = document.createElement("another-waste-badge");
+    const badgeTimeline = document.createElement("another-waste-badge");
+
     const hass = makeHass();
     card.setConfig(initialConfig);
     card.hass = hass;
     editor.setConfig(initialConfig);
     editor.hass = hass;
 
+    badgeCapsule.setConfig({ type: "custom:another-waste-badge", entity: initialConfig.entity, variant: "capsule" });
+    badgeMinimal.setConfig({ type: "custom:another-waste-badge", entity: initialConfig.entity, variant: "minimal" });
+    badgeTimeline.setConfig({ type: "custom:another-waste-badge", entity: initialConfig.entity, variant: "timeline", max_items: 2 });
+    [badgeCapsule, badgeMinimal, badgeTimeline].forEach((b) => (b.hass = hass));
+
     editor.addEventListener("config-changed", (ev) => {
       card.setConfig(ev.detail.config);
+      [badgeCapsule, badgeMinimal, badgeTimeline].forEach((b) => {
+        b.setConfig({ ...b._config, waste_types: ev.detail.config.waste_types, override_defaults: ev.detail.config.override_defaults });
+      });
     });
 
+    const badgeBar = document.getElementById("badge-bar");
+    badgeBar.append(badgeCapsule, badgeMinimal, badgeTimeline);
     document.getElementById("card-slot").appendChild(card);
     document.getElementById("editor-slot").appendChild(editor);
 
@@ -156,6 +172,7 @@
       const nextHass = makeHass();
       card.hass = nextHass;
       editor.hass = nextHass;
+      [badgeCapsule, badgeMinimal, badgeTimeline].forEach((b) => (b.hass = nextHass));
     });
   </script>
 </body>

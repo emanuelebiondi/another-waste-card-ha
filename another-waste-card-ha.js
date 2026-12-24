@@ -1,4 +1,4 @@
-function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48 66 56 62 58 53 C55 51 52 51 50 51 Z M43 65 L52 56" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>';case"recycle":return'<path d="M46 53 L50 48 L54 53 M57 59 L54 64 L49 62 M43 62 L41 57 L45 55" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>';case"paper":return'<rect x="43" y="49" width="14" height="16" rx="2" fill="none" stroke="white" stroke-width="2.2" opacity="0.92"/><line x1="46" y1="54" x2="54" y2="54" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.9"/><line x1="46" y1="59" x2="52" y2="59" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.9"/>';case"bottle":return'<path d="M48 47 H52 V51 L55 55 V65 H45 V55 L48 51 Z" fill="none" stroke="white" stroke-width="2.2" stroke-linejoin="round" opacity="0.92"/>';case"baby":return'<path d="M44 54 C44 50 56 50 56 54 L54 64 C52 65 48 65 46 64 Z" fill="none" stroke="white" stroke-width="2.2" stroke-linejoin="round" opacity="0.92"/>';case"sprout":return'<path d="M50 65 V51 M50 57 C45 56 44 52 44 52 C44 52 48 51 50 55 M50 59 C55 58 56 54 56 54 C56 54 52 53 50 57" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" opacity="0.92"/>';case"trash":default:return'<circle cx="50" cy="57" r="6.5" fill="none" stroke="white" stroke-width="2.2" opacity="0.9"/><line x1="45.5" y1="52.5" x2="54.5" y2="61.5" stroke="white" stroke-width="2.2" opacity="0.9"/>'}}function C(o,e,a=72,i="bin"){let t=`awc-grad-${i.replace(/[^a-zA-Z0-9_-]/g,"")}`;return`
+function X(r){switch(r){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48 66 56 62 58 53 C55 51 52 51 50 51 Z M43 65 L52 56" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>';case"recycle":return'<path d="M46 53 L50 48 L54 53 M57 59 L54 64 L49 62 M43 62 L41 57 L45 55" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>';case"paper":return'<rect x="43" y="49" width="14" height="16" rx="2" fill="none" stroke="white" stroke-width="2.2" opacity="0.92"/><line x1="46" y1="54" x2="54" y2="54" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.9"/><line x1="46" y1="59" x2="52" y2="59" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.9"/>';case"bottle":return'<path d="M48 47 H52 V51 L55 55 V65 H45 V55 L48 51 Z" fill="none" stroke="white" stroke-width="2.2" stroke-linejoin="round" opacity="0.92"/>';case"baby":return'<path d="M44 54 C44 50 56 50 56 54 L54 64 C52 65 48 65 46 64 Z" fill="none" stroke="white" stroke-width="2.2" stroke-linejoin="round" opacity="0.92"/>';case"sprout":return'<path d="M50 65 V51 M50 57 C45 56 44 52 44 52 C44 52 48 51 50 55 M50 59 C55 58 56 54 56 54 C56 54 52 53 50 57" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" opacity="0.92"/>';case"trash":default:return'<circle cx="50" cy="57" r="6.5" fill="none" stroke="white" stroke-width="2.2" opacity="0.9"/><line x1="45.5" y1="52.5" x2="54.5" y2="61.5" stroke="white" stroke-width="2.2" opacity="0.9"/>'}}function C(r,e,a=72,i="bin"){let t=`awc-grad-${i.replace(/[^a-zA-Z0-9_-]/g,"")}`;return`
     <svg width="${a}" height="${a}" viewBox="0 0 100 106" aria-hidden="true" class="awc-bin-svg">
       <defs>
         <linearGradient id="${t}" x1="0" y1="0" x2="1" y2="1">
@@ -21,9 +21,225 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
       <rect x="43" y="15.5" width="14" height="4.5" rx="2" fill="${e.lid}"/>
       <path d="M31 35 H35 L33.5 84 H30.5 Z" fill="white" opacity="0.13"/>
       <circle cx="50" cy="57" r="14" fill="black" fill-opacity="0.18"/>
-      ${V(o)}
+      ${X(r)}
     </svg>
-  `}var R={brown:"#A16227",marrone:"#A16227",yellow:"#EAB308",giallo:"#EAB308",blue:"#2563EB",blu:"#2563EB",green:"#16A34A",verde:"#16A34A",grey:"#64748B",gray:"#64748B",grigio:"#64748B",purple:"#8B5CF6",viola:"#8B5CF6",lime:"#65A30D",orange:"#EA580C",arancione:"#EA580C",red:"#DC2626",rosso:"#DC2626",cyan:"#0EA5E9",azzurro:"#0EA5E9",pink:"#EC4899"};function y(o,e="#64748B"){if(!o)return e;let a=o.trim().toLowerCase();if(R[a])return R[a];if(/^#[0-9a-f]{6}$/i.test(a))return a.toUpperCase();if(/^#[0-9a-f]{3}$/i.test(a)){let[,i,t,r]=a.split("");return`#${i}${i}${t}${t}${r}${r}`.toUpperCase()}return e}function W(o){let e=y(o).slice(1),a=parseInt(e,16);return{r:a>>16&255,g:a>>8&255,b:a&255}}function E(o,e){let{r:a,g:i,b:t}=W(o),r=p=>Math.max(0,Math.min(255,Math.round(p))),s=r(e>0?a+(255-a)*e:a*(1+e)),c=r(e>0?i+(255-i)*e:i*(1+e)),n=r(e>0?t+(255-t)*e:t*(1+e));return"#"+[s,c,n].map(p=>p.toString(16).padStart(2,"0")).join("").toUpperCase()}function w(o,e=!0){let a=y(o),{r:i,g:t,b:r}=W(a);return{color:a,lid:E(a,-.24),highlight:E(a,.32),badgeBg:`rgba(${i}, ${t}, ${r}, 0.16)`,badgeText:e?E(a,.34):E(a,-.22)}}var _=["hero","week","grid","calendar"],Z=[{id:"organico",match:"organico|umido|organic|bio|food",label:"Organico",subtitle:"Umido alimentare",color:"#A16227",emblem:"leaf",rules:"Scarti di cucina, fondi di caff\xE8, filtri, gusci d'uovo, tovaglioli di carta unti, fiori recisi. Usa solo sacchetti compostabili."},{id:"plastica",match:"plastica|multimateriale|plastic|packaging",label:"Plastica",subtitle:"Imballaggi in plastica",color:"#EAB308",emblem:"recycle",rules:"Bottiglie, flaconi, vaschette, pellicole, buste, piatti e bicchieri di plastica puliti, polistirolo da imballaggio."},{id:"carta",match:"carta|cartone|paper|cardboard",label:"Carta",subtitle:"Carta e cartone",color:"#2563EB",emblem:"paper",rules:"Giornali, riviste, libri, quaderni, scatole e cartoni appiattiti, sacchetti di carta, cartoni della pizza puliti."},{id:"vetro",match:"vetro|glass",label:"Vetro",subtitle:"Bottiglie e vasetti",color:"#16A34A",emblem:"bottle",rules:"Bottiglie, barattoli e vasetti in vetro senza tappo. No cristallo, specchi, lampadine, ceramica o pyrex."},{id:"secco",match:"secco|indifferenziato|residuo|general|residual|rest",label:"Secco",subtitle:"Indifferenziato",color:"#64748B",emblem:"trash",rules:"Tutto ci\xF2 che non \xE8 riciclabile: scontrini, spugne, lettiere sintetiche, mozziconi, oggetti in gomma o plastica dura."},{id:"pannolini",match:"pannolini|pannoloni|diaper|sanitari",label:"Pannolini",subtitle:"Tessili sanitari",color:"#8B5CF6",emblem:"baby",rules:"Pannolini, pannoloni e traversine igieniche in sacchetto dedicato ben chiuso."},{id:"sfalcio",match:"sfalcio|sfalci|verde|potature|garden|green",label:"Sfalcio",subtitle:"Verde e potature",color:"#65A30D",emblem:"sprout",rules:"Erba tagliata, foglie, piccole potature di siepi e rami fascicolati. No terra, sassi o vasi."}];function L(o){return{...o,color:y(o.color),emblem:o.emblem??"trash"}}function M(o){let e=Array.isArray(o.waste_types)?o.waste_types:[];if(o.override_defaults)return e.map(L);let a=Z.map(L);for(let i of e){let t=a.findIndex(r=>!!(i.id&&r.id&&i.id.toLowerCase()===r.id.toLowerCase()||i.label&&r.label.toLowerCase()===i.label.toLowerCase()||i.match&&S(i.match,r.match)||i.match&&S(r.label,i.match)));if(t>=0){let r=a[t];a[t]={...r,...i,match:i.match&&J(i.match)?i.match:r.match,label:i.label||r.label,subtitle:i.subtitle??r.subtitle,color:y(i.color,r.color),emblem:i.emblem??r.emblem,rules:i.rules??r.rules}}else a.push(L(i))}return a}function J(o){return o.includes("|")||o.startsWith("/")&&o.lastIndexOf("/")>0}function S(o,e){if(!o||!e)return!1;let a=e.trim();if(a.startsWith("/")&&a.lastIndexOf("/")>0){let r=a.lastIndexOf("/"),s=a.slice(1,r),c=a.slice(r+1)||"i";try{return new RegExp(s,c.includes("i")?c:`${c}i`).test(o)}catch{}}let i=o.toLowerCase();return a.split("|").map(r=>r.trim().toLowerCase()).filter(Boolean).some(r=>i.includes(r))}function N(o,e,a=!0){let i=(o||"").trim();if(!i)return null;for(let t of e)if(S(i,t.match)||S(i,t.label))return{key:(t.id||t.label).toLowerCase(),label:t.label||i,subtitle:t.subtitle||"",color:y(t.color),emblem:t.emblem||"trash",rules:t.rules||"",rawSummary:i};return a?{key:i.toLowerCase().replace(/\s+/g,"_"),label:i,subtitle:"Raccolta",color:"#64748B",emblem:"trash",rules:"",rawSummary:i}:null}var Q=["Domenica","Luned\xEC","Marted\xEC","Mercoled\xEC","Gioved\xEC","Venerd\xEC","Sabato"],I=["Dom","Lun","Mar","Mer","Gio","Ven","Sab"],j=["Gennaio","Febbraio","Marzo","Aprile","Maggio","Giugno","Luglio","Agosto","Settembre","Ottobre","Novembre","Dicembre"],z=["Gen","Feb","Mar","Apr","Mag","Giu","Lug","Ago","Set","Ott","Nov","Dic"];function m(o){let e=o.getFullYear(),a=String(o.getMonth()+1).padStart(2,"0"),i=String(o.getDate()).padStart(2,"0");return`${e}-${a}-${i}`}function v(o){let[e,a,i]=o.split("-").map(Number);return new Date(e,a-1,i)}function k(o,e){let a=v(o);return a.setDate(a.getDate()+e),m(a)}function B(o,e){let a=v(o),i=v(e);return Math.round((i.getTime()-a.getTime())/(1e3*60*60*24))}function $(o){let e=v(o);return`${Q[e.getDay()]} ${e.getDate()} ${z[e.getMonth()]}`}function X(o){if(o.start?.date)return o.start.date.slice(0,10);if(o.start?.dateTime){let e=new Date(o.start.dateTime);return Number.isNaN(e.getTime())?o.start.dateTime.slice(0,10):m(e)}return null}function O(o,e,a=!0){let i=new Map;for(let t of o){let r=X(t);if(!r)continue;let s=N(t.summary??"",e,a);if(!s)continue;let c=i.get(r)??[];c.some(n=>n.key===s.key)||(c.push(s),i.set(r,c))}return i}function P(o,e="18:00"){let[a,i]=(e||"18:00").split(":"),t=Number(a),r=Number(i||"0");return Number.isNaN(t)||Number.isNaN(r)?!1:o.getHours()*60+o.getMinutes()>=t*60+r}function F(o,e,a="18:00",i="entro le 06:00"){let t=m(e),r=P(e,a),s=r?k(t,1):t,c=Array.from(o.keys()).filter(h=>h>=s&&(o.get(h)?.length??0)>0).sort();if(c.length===0)return null;let n=c[0],p=o.get(n)??[],l=B(t,n),g=`TRA ${l} GIORNI`,d=$(n),f=!1;return l===0?(g="OGGI",d="Ritiro previsto oggi",f=!0):l===1&&(g=r?"STASERA FUORI":"DOMANI",d=r?`Ritiro domani mattina${i?` \xB7 ${i}`:""}`:"Da esporre questa sera",f=!0),{date:n,daysLeft:l,items:p,badge:g,sub:d,urgent:f}}function G(o,e,a,i="18:00"){let t=m(a),r=P(a,i)?k(t,1):t,s=Array.from(o.keys()).filter(c=>c>=r).sort();return e.map(c=>{let n=(c.id||c.label).toLowerCase(),p=null;for(let l of s)if((o.get(l)??[]).some(d=>d.key===n)){p=l;break}return{wasteType:c,nextDate:p,daysLeft:p?B(t,p):999}}).sort((c,n)=>c.daysLeft-n.daysLeft)}var ee=5*60*1e3,H=new Map;async function K(o,e,a,i,t=!1){if(!e.length)return[];let r=`${e.slice().sort().join(",")}|${a}|${i}`,s=H.get(r);if(!t&&s&&Date.now()-s.fetchedAt<ee)return s.events;let c=encodeURIComponent(`${a}T00:00:00`),n=encodeURIComponent(`${i}T23:59:59`),l=(await Promise.all(e.map(g=>o.callApi("GET",`calendars/${g}?start=${c}&end=${n}`)))).flat().filter(Boolean);return H.set(r,{fetchedAt:Date.now(),events:l}),l}var Y=`
+  `}var G={brown:"#A16227",marrone:"#A16227",yellow:"#EAB308",giallo:"#EAB308",blue:"#2563EB",blu:"#2563EB",green:"#16A34A",verde:"#16A34A",grey:"#64748B",gray:"#64748B",grigio:"#64748B",purple:"#8B5CF6",viola:"#8B5CF6",lime:"#65A30D",orange:"#EA580C",arancione:"#EA580C",red:"#DC2626",rosso:"#DC2626",cyan:"#0EA5E9",azzurro:"#0EA5E9",pink:"#EC4899"};function y(r,e="#64748B"){if(!r)return e;let a=r.trim().toLowerCase();if(G[a])return G[a];if(/^#[0-9a-f]{6}$/i.test(a))return a.toUpperCase();if(/^#[0-9a-f]{3}$/i.test(a)){let[,i,t,s]=a.split("");return`#${i}${i}${t}${t}${s}${s}`.toUpperCase()}return e}function K(r){let e=y(r).slice(1),a=parseInt(e,16);return{r:a>>16&255,g:a>>8&255,b:a&255}}function D(r,e){let{r:a,g:i,b:t}=K(r),s=c=>Math.max(0,Math.min(255,Math.round(c))),o=s(e>0?a+(255-a)*e:a*(1+e)),l=s(e>0?i+(255-i)*e:i*(1+e)),n=s(e>0?t+(255-t)*e:t*(1+e));return"#"+[o,l,n].map(c=>c.toString(16).padStart(2,"0")).join("").toUpperCase()}function b(r,e=!0){let a=y(r),{r:i,g:t,b:s}=K(a);return{color:a,lid:D(a,-.24),highlight:D(a,.32),badgeBg:`rgba(${i}, ${t}, ${s}, 0.16)`,badgeText:e?D(a,.34):D(a,-.22)}}var E=["hero","week","grid","calendar"],ee=[{id:"organico",match:"organico|umido|organic|bio|food",label:"Organico",subtitle:"Umido alimentare",color:"#A16227",emblem:"leaf",rules:"Scarti di cucina, fondi di caff\xE8, filtri, gusci d'uovo, tovaglioli di carta unti, fiori recisi. Usa solo sacchetti compostabili."},{id:"plastica",match:"plastica|multimateriale|plastic|packaging",label:"Plastica",subtitle:"Imballaggi in plastica",color:"#EAB308",emblem:"recycle",rules:"Bottiglie, flaconi, vaschette, pellicole, buste, piatti e bicchieri di plastica puliti, polistirolo da imballaggio."},{id:"carta",match:"carta|cartone|paper|cardboard",label:"Carta",subtitle:"Carta e cartone",color:"#2563EB",emblem:"paper",rules:"Giornali, riviste, libri, quaderni, scatole e cartoni appiattiti, sacchetti di carta, cartoni della pizza puliti."},{id:"vetro",match:"vetro|glass",label:"Vetro",subtitle:"Bottiglie e vasetti",color:"#16A34A",emblem:"bottle",rules:"Bottiglie, barattoli e vasetti in vetro senza tappo. No cristallo, specchi, lampadine, ceramica o pyrex."},{id:"secco",match:"secco|indifferenziato|residuo|general|residual|rest",label:"Secco",subtitle:"Indifferenziato",color:"#64748B",emblem:"trash",rules:"Tutto ci\xF2 che non \xE8 riciclabile: scontrini, spugne, lettiere sintetiche, mozziconi, oggetti in gomma o plastica dura."},{id:"pannolini",match:"pannolini|pannoloni|diaper|sanitari",label:"Pannolini",subtitle:"Tessili sanitari",color:"#8B5CF6",emblem:"baby",rules:"Pannolini, pannoloni e traversine igieniche in sacchetto dedicato ben chiuso."},{id:"sfalcio",match:"sfalcio|sfalci|verde|potature|garden|green",label:"Sfalcio",subtitle:"Verde e potature",color:"#65A30D",emblem:"sprout",rules:"Erba tagliata, foglie, piccole potature di siepi e rami fascicolati. No terra, sassi o vasi."}];function F(r){return{...r,color:y(r.color),emblem:r.emblem??"trash"}}function S(r){let e=Array.isArray(r.waste_types)?r.waste_types:[];if(r.override_defaults)return e.map(F);let a=ee.map(F);for(let i of e){let t=a.findIndex(s=>!!(i.id&&s.id&&i.id.toLowerCase()===s.id.toLowerCase()||i.label&&s.label.toLowerCase()===i.label.toLowerCase()||i.match&&L(i.match,s.match)||i.match&&L(s.label,i.match)));if(t>=0){let s=a[t];a[t]={...s,...i,match:i.match&&te(i.match)?i.match:s.match,label:i.label||s.label,subtitle:i.subtitle??s.subtitle,color:y(i.color,s.color),emblem:i.emblem??s.emblem,rules:i.rules??s.rules}}else a.push(F(i))}return a}function te(r){return r.includes("|")||r.startsWith("/")&&r.lastIndexOf("/")>0}function L(r,e){if(!r||!e)return!1;let a=e.trim();if(a.startsWith("/")&&a.lastIndexOf("/")>0){let s=a.lastIndexOf("/"),o=a.slice(1,s),l=a.slice(s+1)||"i";try{return new RegExp(o,l.includes("i")?l:`${l}i`).test(r)}catch{}}let i=r.toLowerCase();return a.split("|").map(s=>s.trim().toLowerCase()).filter(Boolean).some(s=>i.includes(s))}function Y(r,e,a=!0){let i=(r||"").trim();if(!i)return null;for(let t of e)if(L(i,t.match)||L(i,t.label))return{key:(t.id||t.label).toLowerCase(),label:t.label||i,subtitle:t.subtitle||"",color:y(t.color),emblem:t.emblem||"trash",rules:t.rules||"",rawSummary:i};return a?{key:i.toLowerCase().replace(/\s+/g,"_"),label:i,subtitle:"Raccolta",color:"#64748B",emblem:"trash",rules:"",rawSummary:i}:null}var ae=["Domenica","Luned\xEC","Marted\xEC","Mercoled\xEC","Gioved\xEC","Venerd\xEC","Sabato"],M=["Dom","Lun","Mar","Mer","Gio","Ven","Sab"],V=["Gennaio","Febbraio","Marzo","Aprile","Maggio","Giugno","Luglio","Agosto","Settembre","Ottobre","Novembre","Dicembre"],O=["Gen","Feb","Mar","Apr","Mag","Giu","Lug","Ago","Set","Ott","Nov","Dic"];function m(r){let e=r.getFullYear(),a=String(r.getMonth()+1).padStart(2,"0"),i=String(r.getDate()).padStart(2,"0");return`${e}-${a}-${i}`}function x(r){let[e,a,i]=r.split("-").map(Number);return new Date(e,a-1,i)}function _(r,e){let a=x(r);return a.setDate(a.getDate()+e),m(a)}function I(r,e){let a=x(r),i=x(e);return Math.round((i.getTime()-a.getTime())/(1e3*60*60*24))}function A(r){let e=x(r);return`${ae[e.getDay()]} ${e.getDate()} ${O[e.getMonth()]}`}function ie(r){if(r.start?.date)return r.start.date.slice(0,10);if(r.start?.dateTime){let e=new Date(r.start.dateTime);return Number.isNaN(e.getTime())?r.start.dateTime.slice(0,10):m(e)}return null}function W(r,e,a=!0){let i=new Map;for(let t of r){let s=ie(t);if(!s)continue;let o=Y(t.summary??"",e,a);if(!o)continue;let l=i.get(s)??[];l.some(n=>n.key===o.key)||(l.push(o),i.set(s,l))}return i}function z(r,e="18:00"){let[a,i]=(e||"18:00").split(":"),t=Number(a),s=Number(i||"0");return Number.isNaN(t)||Number.isNaN(s)?!1:r.getHours()*60+r.getMinutes()>=t*60+s}function H(r,e,a="18:00",i="entro le 06:00"){let t=m(e),s=z(e,a),o=s?_(t,1):t,l=Array.from(r.keys()).filter(h=>h>=o&&(r.get(h)?.length??0)>0).sort();if(l.length===0)return null;let n=l[0],c=r.get(n)??[],p=I(t,n),f=`TRA ${p} GIORNI`,d=A(n),u=!1;return p===0?(f="OGGI",d="Ritiro previsto oggi",u=!0):p===1&&(f=s?"STASERA FUORI":"DOMANI",d=s?`Ritiro domani mattina${i?` \xB7 ${i}`:""}`:"Da esporre questa sera",u=!0),{date:n,daysLeft:p,items:c,badge:f,sub:d,urgent:u}}function q(r,e,a,i="18:00"){let t=m(a),s=z(a,i)?_(t,1):t,o=Array.from(r.keys()).filter(l=>l>=s).sort();return e.map(l=>{let n=(l.id||l.label).toLowerCase(),c=null;for(let p of o)if((r.get(p)??[]).some(d=>d.key===n)){c=p;break}return{wasteType:l,nextDate:c,daysLeft:c?I(t,c):999}}).sort((l,n)=>l.daysLeft-n.daysLeft)}var se=5*60*1e3,U=new Map;async function R(r,e,a,i,t=!1){if(!e.length)return[];let s=`${e.slice().sort().join(",")}|${a}|${i}`,o=U.get(s);if(!t&&o&&Date.now()-o.fetchedAt<se)return o.events;let l=encodeURIComponent(`${a}T00:00:00`),n=encodeURIComponent(`${i}T23:59:59`),p=(await Promise.all(e.map(f=>r.callApi("GET",`calendars/${f}?start=${l}&end=${n}`)))).flat().filter(Boolean);return U.set(s,{fetchedAt:Date.now(),events:p}),p}function g(r){return r.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function T(r){let e=[];if(r.entity&&e.push(r.entity),Array.isArray(r.entities))for(let a of r.entities)a&&!e.includes(a)&&e.push(a);return e}var re=`
+  :host {
+    display: inline-flex;
+    vertical-align: middle;
+    --awb-bg: var(--ha-card-background, var(--card-background-color, #ffffff));
+    --awb-border: var(--ha-card-border-color, var(--divider-color, rgba(0, 0, 0, 0.1)));
+    --awb-text: var(--primary-text-color, #141923);
+    --awb-muted: var(--secondary-text-color, #5b6577);
+    font-family: var(--paper-font-body1_-_font-family, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  .awb-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .awb-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 40px;
+    padding: 4px 12px 4px 6px;
+    border-radius: 999px;
+    background: var(--awb-bg);
+    border: 1px solid var(--awb-border);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    color: var(--awb-text);
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    user-select: none;
+  }
+
+  .awb-pill:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  .awb-pill.minimal {
+    height: 36px;
+    padding: 3px 12px 3px 7px;
+    gap: 7px;
+  }
+
+  .awb-halo {
+    height: 30px;
+    min-width: 30px;
+    padding: 0 4px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .awb-bins {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .awb-bins > svg + svg {
+    margin-left: -8px;
+  }
+
+  .awb-bin-svg, svg {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .awb-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+    min-width: 0;
+  }
+
+  .awb-title {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--awb-text);
+    white-space: nowrap;
+  }
+
+  .awb-sub {
+    font-size: 10.5px;
+    color: var(--awb-muted);
+    white-space: nowrap;
+  }
+
+  .awb-inline-text {
+    font-size: 12.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .awb-sep {
+    opacity: 0.45;
+  }
+
+  .awb-tag {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+
+  .awb-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+`;function oe(r,e){return r===0?"Oggi":r===1?e?"Stasera":"Domani":`Tra ${r} gg`}var B=class extends HTMLElement{_config;_hass;_events=[];_lastFetchKey="";_lastFetchTs=0;constructor(){super(),this.attachShadow({mode:"open"})}static getConfigElement(){return document.createElement("another-waste-badge-editor")}static getStubConfig(e){return{entity:(e?Object.keys(e.states).filter(i=>i.startsWith("calendar.")):[])[0]||"calendar.raccolta_differenziata",variant:"capsule",evening_cutoff:"18:00",max_items:2}}setConfig(e){if(!e.entity&&(!e.entities||e.entities.length===0))throw new Error("Specifica 'entity' per il badge raccolta rifiuti.");this._config={variant:"capsule",evening_cutoff:"18:00",max_items:2,show_unmatched:!0,...e},this._lastFetchKey="",this._maybeFetch(),this._render()}set hass(e){let a=!this._hass,i=this._hass?.themes?.darkMode;this._hass=e,this._maybeFetch(),(a||i!==e.themes?.darkMode)&&this._render()}async _maybeFetch(){if(!this._hass||!this._config)return;let e=T(this._config);if(!e.length)return;let i=m(new Date),t=_(i,30),s=`${e.join(",")}|${i}|${t}`,o=Date.now()-this._lastFetchTs>5*60*1e3;if(!(this._lastFetchKey===s&&!o)){this._lastFetchKey=s;try{this._events=await R(this._hass,e,i,t),this._lastFetchTs=Date.now(),this._render()}catch{this._render()}}}_render(){if(!this.shadowRoot||!this._config)return;let e=new Date,a=this._hass?.themes?.darkMode??!1,i=S(this._config),t=W(this._events,i,this._config.show_unmatched!==!1),s=this._config.evening_cutoff||"18:00",o=z(e,s),l=this._config.variant||"capsule",n="";if(l==="timeline"){let c=m(e),p=o?_(c,1):c,f=Math.max(1,Math.min(4,this._config.max_items??2)),d=Array.from(t.keys()).filter(u=>u>=p).sort().slice(0,f);n=d.length?`<div class="awb-row">
+            ${d.map((u,h)=>this._renderSingleCapsule(t.get(u)??[],u,I(c,u),o,a,`tl-${h}`,!1)).join("")}
+          </div>`:this._renderPlaceholder()}else{let c=H(t,e,s,"");c?n=this._renderSingleCapsule(c.items,c.date,c.daysLeft,o,a,"main",l==="minimal"):n=this._renderPlaceholder()}this.shadowRoot.innerHTML=`
+      <style>${re}</style>
+      ${n}
+    `,this.shadowRoot.querySelectorAll("[data-badge-tap]").forEach(c=>{c.addEventListener("click",()=>this._handleTap())})}_renderSingleCapsule(e,a,i,t,s,o,l){if(!e.length)return this._renderPlaceholder();let n=b(e[0].color,s),c=x(a),p=`${M[c.getDay()]} ${c.getDate()}`,f=oe(i,t),d=i<=1,u=e.map($=>$.label).join(" + "),h=e.length>1?23:27,w=`
+      <span class="awb-bins">
+        ${e.slice(0,3).map(($,Q)=>C($.emblem,b($.color,s),h,`badge-${o}-${Q}-${$.key}`)).join("")}
+      </span>
+    `;return l?`
+        <div class="awb-pill minimal" data-badge-tap="1" style="border-color:${d?n.color:"var(--awb-border)"}">
+          ${w}
+          <span class="awb-inline-text">
+            <span>${g(u)}</span>
+            <span class="awb-sep">\xB7</span>
+            <span style="color:${n.badgeText}">${g(f)}</span>
+          </span>
+          ${d?`<span class="awb-dot" style="background:${n.color}"></span>`:""}
+        </div>
+      `:`
+      <div class="awb-pill" data-badge-tap="1" style="border-color:${d?n.color:"var(--awb-border)"}">
+        <span class="awb-halo" style="background:${n.badgeBg}">
+          ${w}
+        </span>
+        <span class="awb-info">
+          <span class="awb-title">${g(u)}</span>
+          <span class="awb-sub">${g(p)}</span>
+        </span>
+        <span class="awb-tag" style="background:${d?n.color:n.badgeBg}; color:${d?"#ffffff":n.badgeText}">
+          ${g(f)}
+        </span>
+      </div>
+    `}_renderPlaceholder(){return`
+      <div class="awb-pill minimal" data-badge-tap="1">
+        <span class="awb-inline-text" style="color:var(--awb-muted)">\u267B\uFE0F Nessun ritiro</span>
+      </div>
+    `}_handleTap(){let e=this._config.navigation_path;if(e){window.history.pushState(null,"",e),window.dispatchEvent(new Event("location-changed"));return}let a=T(this._config)[0];a&&this.dispatchEvent(new CustomEvent("hass-more-info",{detail:{entityId:a},bubbles:!0,composed:!0}))}};var ne=`
+  :host {
+    display: block;
+    color: var(--primary-text-color, #eef1f6);
+    font-family: var(--paper-font-body1_-_font-family, system-ui, sans-serif);
+  }
+  * { box-sizing: border-box; }
+  .be-wrap { display: flex; flex-direction: column; gap: 12px; padding: 4px 0; }
+  .be-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+  .be-field { display: flex; flex-direction: column; gap: 4px; }
+  .be-label { font-size: 12px; color: var(--secondary-text-color, #9aa3b2); font-weight: 500; }
+  input[type="text"], input[type="number"], select {
+    width: 100%;
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--divider-color, rgba(255,255,255,0.16));
+    background: var(--secondary-background-color, rgba(255,255,255,0.05));
+    color: var(--primary-text-color, #eef1f6);
+    font-size: 13px;
+    font-family: inherit;
+  }
+`,N=class extends HTMLElement{_config={type:"custom:another-waste-badge"};_hass;constructor(){super(),this.attachShadow({mode:"open"})}setConfig(e){this._config={...e},this._render()}set hass(e){let a=!this._hass;this._hass=e,a&&this._render()}_emit(e){this._config=e,this.dispatchEvent(new CustomEvent("config-changed",{detail:{config:e},bubbles:!0,composed:!0}))}_render(){if(!this.shadowRoot)return;let e=this._hass?Object.keys(this._hass.states).filter(i=>i.startsWith("calendar.")).sort():[],a=this._config.variant||"capsule";this.shadowRoot.innerHTML=`
+      <style>${ne}</style>
+      <div class="be-wrap">
+        <div class="be-row">
+          <div class="be-field">
+            <label class="be-label">Entit\xE0 Calendario</label>
+            ${e.length>0?`<select data-field="entity">
+                    ${e.map(i=>`<option value="${g(i)}" ${this._config.entity===i?"selected":""}>${g(i)}</option>`).join("")}
+                  </select>`:`<input type="text" data-field="entity" value="${g(this._config.entity||"")}" />`}
+          </div>
+
+          <div class="be-field">
+            <label class="be-label">Stile Design Badge</label>
+            <select data-field="variant">
+              <option value="capsule" ${a==="capsule"?"selected":""}>Capsula Bicolore (Design)</option>
+              <option value="minimal" ${a==="minimal"?"selected":""}>Minimale Compatta</option>
+              <option value="timeline" ${a==="timeline"?"selected":""}>Multi-giorno (Prossimi 2-3)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="be-row">
+          <div class="be-field">
+            <label class="be-label">Cambio serata ("Stasera")</label>
+            <input type="text" data-field="evening_cutoff" value="${g(this._config.evening_cutoff??"18:00")}" />
+          </div>
+          <div class="be-field">
+            <label class="be-label">Percorso al click (opzionale)</label>
+            <input type="text" data-field="navigation_path" value="${g(this._config.navigation_path||"")}" placeholder="/lovelace/1" />
+          </div>
+          ${a==="timeline"?`<div class="be-field">
+                  <label class="be-label">Giorni mostrati</label>
+                  <input type="number" min="1" max="4" data-field="max_items" value="${this._config.max_items??2}" />
+                </div>`:""}
+        </div>
+      </div>
+    `,this.shadowRoot.querySelectorAll("[data-field]").forEach(i=>{i.addEventListener("change",()=>{let t=i.dataset.field,s={...this._config};i instanceof HTMLInputElement&&i.type==="number"?s[t]=Number(i.value)||2:s[t]=i.value,this._emit(s),t==="variant"&&this._render()})})}};var Z=`
   :host {
     display: block;
     --awc-card-bg: var(--ha-card-background, var(--card-background-color, #1c1f26));
@@ -578,16 +794,16 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
     color: #f87171;
     font-size: 12px;
   }
-`;function u(o){return o.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function U(o){let e=[];if(o.entity&&e.push(o.entity),Array.isArray(o.entities))for(let a of o.entities)a&&!e.includes(a)&&e.push(a);return e}var T=class extends HTMLElement{_config;_hass;_events=[];_loading=!1;_error=null;_lastFetchKey="";_lastFetchTs=0;_expandedInfoKey=null;_selectedCalDate=null;_calYear;_calMonth;constructor(){super(),this.attachShadow({mode:"open"});let e=new Date;this._calYear=e.getFullYear(),this._calMonth=e.getMonth()}static getConfigElement(){return document.createElement("another-waste-card-editor")}static getStubConfig(e){return{entity:(e?Object.keys(e.states).filter(i=>i.startsWith("calendar.")):[])[0]||"calendar.raccolta_differenziata",title:"Raccolta Differenziata",sections:[..._],evening_cutoff:"18:00",pickup_deadline:"entro le 06:00"}}setConfig(e){if(!e.entity&&(!e.entities||e.entities.length===0))throw new Error("Specifica 'entity' (es. calendar.latina_...) nella configurazione della card.");this._config={title:"Raccolta Differenziata",show_header:!0,sections:[..._],evening_cutoff:"18:00",pickup_deadline:"entro le 06:00",days_to_show:7,show_unmatched:!0,...e},this._lastFetchKey="",this._maybeFetch(),this._render()}set hass(e){let a=!this._hass,i=this._hass?.themes?.darkMode;this._hass=e,this._maybeFetch(),(a||i!==e.themes?.darkMode)&&this._render()}getCardSize(){let e=this._getActiveSections();return Math.max(2,e.length*3)}getGridOptions(){return{columns:12,min_columns:6,rows:"auto"}}_getNow(){return new Date}_isDark(){return this._hass?.themes?.darkMode??!0}_getActiveSections(){let e=this._config?.sections;return!Array.isArray(e)||e.length===0?[..._]:e.filter(a=>a==="hero"||a==="week"||a==="grid"||a==="calendar")}_getFetchRange(){let e=this._getNow(),a=m(e),i=k(a,65),t=new Date(this._calYear,this._calMonth,1),r=new Date(this._calYear,this._calMonth+1,0),s=m(t),c=m(r),n=s<a?s:a,p=c>i?c:i;return{startIso:n,endIso:p}}async _maybeFetch(e=!1){if(!this._hass||!this._config)return;let a=U(this._config);if(!a.length)return;let{startIso:i,endIso:t}=this._getFetchRange(),r=`${a.join(",")}|${i}|${t}`,s=Date.now()-this._lastFetchTs>5*60*1e3;if(!(!e&&this._lastFetchKey===r&&!s)){this._lastFetchKey=r,this._loading=!0,this._error=null,this._render();try{this._events=await K(this._hass,a,i,t,e),this._lastFetchTs=Date.now()}catch(c){this._error=c instanceof Error?c.message:String(c)}finally{this._loading=!1,this._render()}}}_render(){if(!this.shadowRoot||!this._config)return;let e=this._getNow(),a=this._isDark(),i=M(this._config),t=O(this._events,i,this._config.show_unmatched!==!1),r=this._getActiveSections(),s=U(this._config),c=this._config.subtitle||this._hass?.states[s[0]]?.attributes?.friendly_name||s[0]||"",n=r.map(p=>{switch(p){case"hero":return this._renderHero(t,e,a);case"week":return this._renderWeek(t,e,a);case"grid":return this._renderGrid(t,i,e,a);case"calendar":return this._renderCalendar(t,i,e,a)}}).join("");this.shadowRoot.innerHTML=`
-      <style>${Y}</style>
+`;var j=class extends HTMLElement{_config;_hass;_events=[];_loading=!1;_error=null;_lastFetchKey="";_lastFetchTs=0;_expandedInfoKey=null;_selectedCalDate=null;_calYear;_calMonth;constructor(){super(),this.attachShadow({mode:"open"});let e=new Date;this._calYear=e.getFullYear(),this._calMonth=e.getMonth()}static getConfigElement(){return document.createElement("another-waste-card-editor")}static getStubConfig(e){return{entity:(e?Object.keys(e.states).filter(i=>i.startsWith("calendar.")):[])[0]||"calendar.raccolta_differenziata",title:"Raccolta Differenziata",sections:[...E],evening_cutoff:"18:00",pickup_deadline:"entro le 06:00"}}setConfig(e){if(!e.entity&&(!e.entities||e.entities.length===0))throw new Error("Specifica 'entity' (es. calendar.latina_...) nella configurazione della card.");this._config={title:"Raccolta Differenziata",show_header:!0,sections:[...E],evening_cutoff:"18:00",pickup_deadline:"entro le 06:00",days_to_show:7,show_unmatched:!0,...e},this._lastFetchKey="",this._maybeFetch(),this._render()}set hass(e){let a=!this._hass,i=this._hass?.themes?.darkMode;this._hass=e,this._maybeFetch(),(a||i!==e.themes?.darkMode)&&this._render()}getCardSize(){let e=this._getActiveSections();return Math.max(2,e.length*3)}getGridOptions(){return{columns:12,min_columns:6,rows:"auto"}}_getNow(){return new Date}_isDark(){return this._hass?.themes?.darkMode??!0}_getActiveSections(){let e=this._config?.sections;return!Array.isArray(e)||e.length===0?[...E]:e.filter(a=>a==="hero"||a==="week"||a==="grid"||a==="calendar")}_getFetchRange(){let e=this._getNow(),a=m(e),i=_(a,65),t=new Date(this._calYear,this._calMonth,1),s=new Date(this._calYear,this._calMonth+1,0),o=m(t),l=m(s),n=o<a?o:a,c=l>i?l:i;return{startIso:n,endIso:c}}async _maybeFetch(e=!1){if(!this._hass||!this._config)return;let a=T(this._config);if(!a.length)return;let{startIso:i,endIso:t}=this._getFetchRange(),s=`${a.join(",")}|${i}|${t}`,o=Date.now()-this._lastFetchTs>5*60*1e3;if(!(!e&&this._lastFetchKey===s&&!o)){this._lastFetchKey=s,this._loading=!0,this._error=null,this._render();try{this._events=await R(this._hass,a,i,t,e),this._lastFetchTs=Date.now()}catch(l){this._error=l instanceof Error?l.message:String(l)}finally{this._loading=!1,this._render()}}}_render(){if(!this.shadowRoot||!this._config)return;let e=this._getNow(),a=this._isDark(),i=S(this._config),t=W(this._events,i,this._config.show_unmatched!==!1),s=this._getActiveSections(),o=T(this._config),l=this._config.subtitle||this._hass?.states[o[0]]?.attributes?.friendly_name||o[0]||"",n=s.map(c=>{switch(c){case"hero":return this._renderHero(t,e,a);case"week":return this._renderWeek(t,e,a);case"grid":return this._renderGrid(t,i,e,a);case"calendar":return this._renderCalendar(t,i,e,a)}}).join("");this.shadowRoot.innerHTML=`
+      <style>${Z}</style>
       <ha-card class="awc-card">
         ${this._config.show_header!==!1?`
           <div class="awc-header">
             <div class="awc-header-left">
               <div class="awc-logo">\u267B\uFE0F</div>
               <div style="min-width:0">
-                <h2 class="awc-title">${u(this._config.title||"Raccolta Differenziata")}</h2>
-                ${c?`<p class="awc-subtitle">${u(c)}</p>`:""}
+                <h2 class="awc-title">${g(this._config.title||"Raccolta Differenziata")}</h2>
+                ${l?`<p class="awc-subtitle">${g(l)}</p>`:""}
               </div>
             </div>
             <button class="awc-refresh-btn" data-action="refresh" title="Aggiorna calendario">
@@ -595,35 +811,35 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
             </button>
           </div>
         `:""}
-        ${this._error?`<div class="awc-error-state">Errore caricamento calendario: ${u(this._error)}</div>`:""}
+        ${this._error?`<div class="awc-error-state">Errore caricamento calendario: ${g(this._error)}</div>`:""}
         ${n}
       </ha-card>
-    `,this._bindEvents()}_renderHero(e,a,i){let t=F(e,a,this._config.evening_cutoff||"18:00",this._config.pickup_deadline||"");if(!t)return`
+    `,this._bindEvents()}_renderHero(e,a,i){let t=H(e,a,this._config.evening_cutoff||"18:00",this._config.pickup_deadline||"");if(!t)return`
         <section class="awc-section">
           <div class="awc-empty-state">
             ${this._loading?"Caricamento prossimi ritiri\u2026":"Nessun ritiro trovato nei prossimi giorni."}
           </div>
         </section>
-      `;let r=Array.from(e.keys()).filter(n=>n>t.date).sort().slice(0,2),s=w(t.items[0].color,i),c=t.items.find(n=>n.key===this._expandedInfoKey&&n.rules);return`
+      `;let s=Array.from(e.keys()).filter(n=>n>t.date).sort().slice(0,2),o=b(t.items[0].color,i),l=t.items.find(n=>n.key===this._expandedInfoKey&&n.rules);return`
       <section class="awc-section">
-        <div class="awc-hero-glow" style="background:${s.color}"></div>
+        <div class="awc-hero-glow" style="background:${o.color}"></div>
         <div class="awc-hero-top">
           <div>
             <div class="awc-badge-row">
-              <span class="awc-status-badge ${t.urgent?"urgent":""}">${u(t.badge)}</span>
-              <span class="awc-date-text">${u($(t.date))}</span>
+              <span class="awc-status-badge ${t.urgent?"urgent":""}">${g(t.badge)}</span>
+              <span class="awc-date-text">${g(A(t.date))}</span>
             </div>
-            <h3 class="awc-hero-heading">${u(t.items.map(n=>n.label).join(" + "))}</h3>
-            <p class="awc-section-sub">${u(t.sub)}</p>
+            <h3 class="awc-hero-heading">${g(t.items.map(n=>n.label).join(" + "))}</h3>
+            <p class="awc-section-sub">${g(t.sub)}</p>
           </div>
 
-          ${r.length>0?`
+          ${s.length>0?`
             <div class="awc-upcoming-pills">
-              ${r.map(n=>{let p=v(n),l=e.get(n)??[];return`
+              ${s.map(n=>{let c=x(n),p=e.get(n)??[];return`
                     <div class="awc-pill">
-                      <strong>${I[p.getDay()]} ${p.getDate()}</strong>
-                      ${l.map(g=>`<span class="awc-dot" style="background:${w(g.color,i).color}"></span>`).join("")}
-                      <span style="color:var(--awc-muted)">${u(l.map(g=>g.label).join(" \xB7 "))}</span>
+                      <strong>${M[c.getDay()]} ${c.getDate()}</strong>
+                      ${p.map(f=>`<span class="awc-dot" style="background:${b(f.color,i).color}"></span>`).join("")}
+                      <span style="color:var(--awc-muted)">${g(p.map(f=>f.label).join(" \xB7 "))}</span>
                     </div>
                   `}).join("")}
             </div>
@@ -631,32 +847,32 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
         </div>
 
         <div class="awc-hero-bins">
-          ${t.items.map((n,p)=>{let l=w(n.color,i),g=C(n.emblem,l,72,`hero-${p}-${n.key}`);return`
+          ${t.items.map((n,c)=>{let p=b(n.color,i),f=C(n.emblem,p,72,`hero-${c}-${n.key}`);return`
                 <div class="awc-hero-bin-card">
-                  <div class="${t.urgent?"awc-bin-float":""}">${g}</div>
+                  <div class="${t.urgent?"awc-bin-float":""}">${f}</div>
                   <div style="min-width:0; flex:1">
                     <div style="display:flex; align-items:center; gap:7px">
-                      <span class="awc-dot" style="background:${l.color}"></span>
-                      <span style="font-weight:700; font-size:14px">${u(n.label)}</span>
+                      <span class="awc-dot" style="background:${p.color}"></span>
+                      <span style="font-weight:700; font-size:14px">${g(n.label)}</span>
                     </div>
-                    ${n.subtitle?`<div class="awc-section-sub">${u(n.subtitle)}</div>`:""}
-                    ${n.rules?`<button class="awc-link-btn" style="color:${l.badgeText}" data-action="toggle-info" data-key="${u(n.key)}">Cosa ci va?</button>`:""}
+                    ${n.subtitle?`<div class="awc-section-sub">${g(n.subtitle)}</div>`:""}
+                    ${n.rules?`<button class="awc-link-btn" style="color:${p.badgeText}" data-action="toggle-info" data-key="${g(n.key)}">Cosa ci va?</button>`:""}
                   </div>
                 </div>
               `}).join("")}
         </div>
 
-        ${c?`
+        ${l?`
           <div class="awc-rules-box">
             <div>
-              <strong>${u(c.label)}:</strong>
-              <span style="color:var(--awc-muted); margin-left:4px">${u(c.rules)}</span>
+              <strong>${g(l.label)}:</strong>
+              <span style="color:var(--awc-muted); margin-left:4px">${g(l.rules)}</span>
             </div>
-            <button class="awc-close-btn" data-action="toggle-info" data-key="${u(c.key)}">\u2715</button>
+            <button class="awc-close-btn" data-action="toggle-info" data-key="${g(l.key)}">\u2715</button>
           </div>
         `:""}
       </section>
-    `}_renderWeek(e,a,i){let t=Math.max(3,Math.min(14,this._config.days_to_show??7)),r=m(a),s=Array.from({length:t},(c,n)=>k(r,n));return`
+    `}_renderWeek(e,a,i){let t=Math.max(3,Math.min(14,this._config.days_to_show??7)),s=m(a),o=Array.from({length:t},(l,n)=>_(s,n));return`
       <section class="awc-section">
         <div class="awc-section-head">
           <div>
@@ -666,19 +882,19 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
         </div>
 
         <div class="awc-week-grid">
-          ${s.map((c,n)=>{let p=v(c),l=e.get(c)??[],g=n===0,d=n===1&&l.length>0,f=g?"Oggi":n===1?"Domani":I[p.getDay()];return`
-                <div class="awc-day-card ${g?"today":d?"tomorrow":""}">
+          ${o.map((l,n)=>{let c=x(l),p=e.get(l)??[],f=n===0,d=n===1&&p.length>0,u=f?"Oggi":n===1?"Domani":M[c.getDay()];return`
+                <div class="awc-day-card ${f?"today":d?"tomorrow":""}">
                   <div>
-                    <div class="awc-day-name">${f}</div>
-                    <div class="awc-day-num">${p.getDate()} ${z[p.getMonth()]}</div>
+                    <div class="awc-day-name">${u}</div>
+                    <div class="awc-day-num">${c.getDate()} ${O[c.getMonth()]}</div>
                   </div>
 
                   <div class="awc-day-bins">
-                    ${l.length>0?l.map((h,x)=>C(h.emblem,w(h.color,i),l.length>1?46:54,`wk-${n}-${x}-${h.key}`)).join(""):'<div class="awc-empty-dot">\u2014</div>'}
+                    ${p.length>0?p.map((h,w)=>C(h.emblem,b(h.color,i),p.length>1?46:54,`wk-${n}-${w}-${h.key}`)).join(""):'<div class="awc-empty-dot">\u2014</div>'}
                   </div>
 
                   <div class="awc-day-tags">
-                    ${l.length>0?l.map(h=>{let x=w(h.color,i);return`<div class="awc-tag" style="background:${x.badgeBg}; color:${x.badgeText}">${u(h.label)}</div>`}).join(""):'<div class="awc-tag" style="color:var(--awc-muted)">Nessun ritiro</div>'}
+                    ${p.length>0?p.map(h=>{let w=b(h.color,i);return`<div class="awc-tag" style="background:${w.badgeBg}; color:${w.badgeText}">${g(h.label)}</div>`}).join(""):'<div class="awc-tag" style="color:var(--awc-muted)">Nessun ritiro</div>'}
                   </div>
                 </div>
               `}).join("")}
@@ -694,40 +910,40 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
         </div>
 
         <div class="awc-bins-grid">
-          ${G(e,a,i,this._config.evening_cutoff||"18:00").map(({wasteType:s,nextDate:c,daysLeft:n},p)=>{let l=(s.id||s.label).toLowerCase(),g=w(s.color,t),d=n<=1,f=this._expandedInfoKey===`grid:${l}`&&!!s.rules,h=n===0?"Oggi":n===1?"Domani":c?`Tra ${n} gg`:"\u2014";return`
-                <div class="awc-tile" data-action="toggle-info" data-key="grid:${u(l)}"
-                  style="${d?`border-color:${g.color}; box-shadow:0 0 0 1px ${g.color}44;`:""}">
+          ${q(e,a,i,this._config.evening_cutoff||"18:00").map(({wasteType:o,nextDate:l,daysLeft:n},c)=>{let p=(o.id||o.label).toLowerCase(),f=b(o.color,t),d=n<=1,u=this._expandedInfoKey===`grid:${p}`&&!!o.rules,h=n===0?"Oggi":n===1?"Domani":l?`Tra ${n} gg`:"\u2014";return`
+                <div class="awc-tile" data-action="toggle-info" data-key="grid:${g(p)}"
+                  style="${d?`border-color:${f.color}; box-shadow:0 0 0 1px ${f.color}44;`:""}">
                   <div class="awc-tile-main">
-                    ${C(s.emblem||"trash",g,52,`grid-${p}-${l}`)}
+                    ${C(o.emblem||"trash",f,52,`grid-${c}-${p}`)}
                     <div class="awc-tile-info">
                       <div class="awc-tile-top">
-                        <span class="awc-tile-name">${u(s.label)}</span>
-                        <span class="awc-countdown-pill" style="background:${d?g.color:g.badgeBg}; color:${d?"#ffffff":g.badgeText}">
+                        <span class="awc-tile-name">${g(o.label)}</span>
+                        <span class="awc-countdown-pill" style="background:${d?f.color:f.badgeBg}; color:${d?"#ffffff":f.badgeText}">
                           ${h}
                         </span>
                       </div>
-                      <div class="awc-section-sub">${c?u($(c)):"Non programmato"}</div>
-                      ${s.subtitle?`<div class="awc-section-sub" style="opacity:0.75">${u(s.subtitle)}</div>`:""}
+                      <div class="awc-section-sub">${l?g(A(l)):"Non programmato"}</div>
+                      ${o.subtitle?`<div class="awc-section-sub" style="opacity:0.75">${g(o.subtitle)}</div>`:""}
                     </div>
                   </div>
-                  ${f?`<div class="awc-tile-rules"><strong>Nel bidone:</strong> ${u(s.rules||"")}</div>`:""}
+                  ${u?`<div class="awc-tile-rules"><strong>Nel bidone:</strong> ${g(o.rules||"")}</div>`:""}
                 </div>
               `}).join("")}
         </div>
       </section>
-    `}_renderCalendar(e,a,i,t){let r=this._calYear,s=this._calMonth,c=m(i),n=new Date(r,s+1,0).getDate(),p=(new Date(r,s,1).getDay()+6)%7,l=[];for(let d=0;d<p;d++)l.push(null);for(let d=1;d<=n;d++){let f=`${r}-${String(s+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`;l.push({day:d,iso:f,items:e.get(f)??[]})}let g=this._selectedCalDate?e.get(this._selectedCalDate)??[]:null;return`
+    `}_renderCalendar(e,a,i,t){let s=this._calYear,o=this._calMonth,l=m(i),n=new Date(s,o+1,0).getDate(),c=(new Date(s,o,1).getDay()+6)%7,p=[];for(let d=0;d<c;d++)p.push(null);for(let d=1;d<=n;d++){let u=`${s}-${String(o+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`;p.push({day:d,iso:u,items:e.get(u)??[]})}let f=this._selectedCalDate?e.get(this._selectedCalDate)??[]:null;return`
       <section class="awc-section">
         <div class="awc-section-head">
           <div class="awc-cal-nav">
             <button class="awc-icon-btn" data-action="prev-month" title="Mese precedente">\u2039</button>
             <div style="padding:0 4px">
-              <h3 class="awc-section-title">${j[s]} ${r}</h3>
+              <h3 class="awc-section-title">${V[o]} ${s}</h3>
             </div>
             <button class="awc-icon-btn" data-action="next-month" title="Mese successivo">\u203A</button>
           </div>
 
           <div class="awc-legend">
-            ${a.map(d=>`<span class="awc-legend-item"><span class="awc-dot" style="background:${w(d.color,t).color}"></span>${u(d.label)}</span>`).join("")}
+            ${a.map(d=>`<span class="awc-legend-item"><span class="awc-dot" style="background:${b(d.color,t).color}"></span>${g(d.label)}</span>`).join("")}
           </div>
         </div>
 
@@ -736,11 +952,11 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
         </div>
 
         <div class="awc-cal-grid">
-          ${l.map(d=>{if(!d)return'<div class="awc-cal-cell empty"></div>';let f=d.iso===c,h=d.iso===this._selectedCalDate;return`
-                <div class="awc-cal-cell ${f?"today":""} ${h?"selected":""}" data-action="select-day" data-date="${d.iso}">
+          ${p.map(d=>{if(!d)return'<div class="awc-cal-cell empty"></div>';let u=d.iso===l,h=d.iso===this._selectedCalDate;return`
+                <div class="awc-cal-cell ${u?"today":""} ${h?"selected":""}" data-action="select-day" data-date="${d.iso}">
                   <div class="awc-cal-num">${d.day}</div>
                   <div class="awc-cal-dots">
-                    ${d.items.map(x=>`<span class="awc-dot" style="background:${w(x.color,t).color}" title="${u(x.label)}"></span>`).join("")}
+                    ${d.items.map(w=>`<span class="awc-dot" style="background:${b(w.color,t).color}" title="${g(w.label)}"></span>`).join("")}
                   </div>
                 </div>
               `}).join("")}
@@ -749,16 +965,16 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
         ${this._selectedCalDate?`
           <div class="awc-cal-detail">
             <div>
-              <strong>${u($(this._selectedCalDate))}</strong>
+              <strong>${g(A(this._selectedCalDate))}</strong>
               <span style="color:var(--awc-muted); margin-left:6px">
-                ${g&&g.length>0?g.map(d=>u(d.label)).join(" \xB7 "):"Nessun ritiro programmato"}
+                ${f&&f.length>0?f.map(d=>g(d.label)).join(" \xB7 "):"Nessun ritiro programmato"}
               </span>
             </div>
             <button class="awc-close-btn" data-action="clear-day">\u2715</button>
           </div>
         `:""}
       </section>
-    `}_bindEvents(){this.shadowRoot&&this.shadowRoot.querySelectorAll("[data-action]").forEach(e=>{e.addEventListener("click",a=>{a.stopPropagation();let i=e.dataset.action;if(i==="refresh")this._maybeFetch(!0);else if(i==="toggle-info"){let t=e.dataset.key||null;this._expandedInfoKey=this._expandedInfoKey===t?null:t,this._render()}else if(i==="prev-month")this._calMonth===0?(this._calMonth=11,this._calYear-=1):this._calMonth-=1,this._selectedCalDate=null,this._maybeFetch(),this._render();else if(i==="next-month")this._calMonth===11?(this._calMonth=0,this._calYear+=1):this._calMonth+=1,this._selectedCalDate=null,this._maybeFetch(),this._render();else if(i==="select-day"){let t=e.dataset.date||null;this._selectedCalDate=this._selectedCalDate===t?null:t,this._render()}else i==="clear-day"&&(this._selectedCalDate=null,this._render())})})}};var q=[{key:"hero",label:"1. Prossimo Ritiro (Hero)"},{key:"week",label:"2. Striscia 7 Giorni"},{key:"grid",label:"3. Griglia Cassonetti"},{key:"calendar",label:"4. Calendario Mensile"}],te=[{value:"leaf",label:"Foglia (Organico)"},{value:"recycle",label:"Riciclo (Plastica)"},{value:"paper",label:"Foglio (Carta)"},{value:"bottle",label:"Bottiglia (Vetro)"},{value:"trash",label:"Generico (Secco)"},{value:"baby",label:"Pannolini"},{value:"sprout",label:"Germoglio (Sfalcio)"}],ae=`
+    `}_bindEvents(){this.shadowRoot&&this.shadowRoot.querySelectorAll("[data-action]").forEach(e=>{e.addEventListener("click",a=>{a.stopPropagation();let i=e.dataset.action;if(i==="refresh")this._maybeFetch(!0);else if(i==="toggle-info"){let t=e.dataset.key||null;this._expandedInfoKey=this._expandedInfoKey===t?null:t,this._render()}else if(i==="prev-month")this._calMonth===0?(this._calMonth=11,this._calYear-=1):this._calMonth-=1,this._selectedCalDate=null,this._maybeFetch(),this._render();else if(i==="next-month")this._calMonth===11?(this._calMonth=0,this._calYear+=1):this._calMonth+=1,this._selectedCalDate=null,this._maybeFetch(),this._render();else if(i==="select-day"){let t=e.dataset.date||null;this._selectedCalDate=this._selectedCalDate===t?null:t,this._render()}else i==="clear-day"&&(this._selectedCalDate=null,this._render())})})}};var J=[{key:"hero",label:"1. Prossimo Ritiro (Hero)"},{key:"week",label:"2. Striscia 7 Giorni"},{key:"grid",label:"3. Griglia Cassonetti"},{key:"calendar",label:"4. Calendario Mensile"}],le=[{value:"leaf",label:"Foglia (Organico)"},{value:"recycle",label:"Riciclo (Plastica)"},{value:"paper",label:"Foglio (Carta)"},{value:"bottle",label:"Bottiglia (Vetro)"},{value:"trash",label:"Generico (Secco)"},{value:"baby",label:"Pannolini"},{value:"sprout",label:"Germoglio (Sfalcio)"}],ce=`
   :host {
     display: block;
     color: var(--primary-text-color, #eef1f6);
@@ -838,8 +1054,8 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
     color: #fff;
   }
   .ed-btn.danger { color: #f87171; }
-`;function b(o){return o.replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}var A=class extends HTMLElement{_config={type:"custom:another-waste-card"};_hass;_ignoreNextRender=!1;constructor(){super(),this.attachShadow({mode:"open"})}setConfig(e){let a=JSON.stringify(this._config)===JSON.stringify(e);if(this._config={...e},this._ignoreNextRender||a){this._ignoreNextRender=!1;return}this._render()}set hass(e){let a=!!this._hass;this._hass=e,a||this._render()}_emit(e,a=!1){this._config=e,this._ignoreNextRender=a,this.dispatchEvent(new CustomEvent("config-changed",{detail:{config:e},bubbles:!0,composed:!0}))}_getCalendarEntities(){let e=new Set;if(this._hass)for(let a of Object.keys(this._hass.states))a.startsWith("calendar.")&&e.add(a);return this._config.entity&&e.add(this._config.entity),Array.from(e).sort()}_render(){if(!this.shadowRoot)return;let e=this._getCalendarEntities(),a=Array.isArray(this._config.sections)&&this._config.sections.length>0?this._config.sections:[..._],i=M(this._config);this.shadowRoot.innerHTML=`
-      <style>${ae}</style>
+`;function v(r){return r.replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}var P=class extends HTMLElement{_config={type:"custom:another-waste-card"};_hass;_ignoreNextRender=!1;constructor(){super(),this.attachShadow({mode:"open"})}setConfig(e){let a=JSON.stringify(this._config)===JSON.stringify(e);if(this._config={...e},this._ignoreNextRender||a){this._ignoreNextRender=!1;return}this._render()}set hass(e){let a=!!this._hass;this._hass=e,a||this._render()}_emit(e,a=!1){this._config=e,this._ignoreNextRender=a,this.dispatchEvent(new CustomEvent("config-changed",{detail:{config:e},bubbles:!0,composed:!0}))}_getCalendarEntities(){let e=new Set;if(this._hass)for(let a of Object.keys(this._hass.states))a.startsWith("calendar.")&&e.add(a);return this._config.entity&&e.add(this._config.entity),Array.from(e).sort()}_render(){if(!this.shadowRoot)return;let e=this._getCalendarEntities(),a=Array.isArray(this._config.sections)&&this._config.sections.length>0?this._config.sections:[...E],i=S(this._config);this.shadowRoot.innerHTML=`
+      <style>${ce}</style>
       <div class="ed-wrap">
         <div class="ed-group">
           <h4 class="ed-heading">Sorgente Calendario & Testata</h4>
@@ -847,23 +1063,23 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
             <div class="ed-field">
               <label class="ed-label">Entit\xE0 Calendario</label>
               ${e.length>0?`<select data-field="entity">
-                      ${e.map(t=>`<option value="${b(t)}" ${this._config.entity===t?"selected":""}>${b(t)}</option>`).join("")}
-                    </select>`:`<input type="text" data-field="entity" value="${b(this._config.entity||"")}" placeholder="calendar.latina_..." />`}
+                      ${e.map(t=>`<option value="${v(t)}" ${this._config.entity===t?"selected":""}>${v(t)}</option>`).join("")}
+                    </select>`:`<input type="text" data-field="entity" value="${v(this._config.entity||"")}" placeholder="calendar.latina_..." />`}
             </div>
             <div class="ed-field">
               <label class="ed-label">Titolo</label>
-              <input type="text" data-field="title" value="${b(this._config.title??"Raccolta Differenziata")}" />
+              <input type="text" data-field="title" value="${v(this._config.title??"Raccolta Differenziata")}" />
             </div>
           </div>
 
           <div class="ed-row">
             <div class="ed-field">
               <label class="ed-label">Orario cambio serata ("Stasera fuori")</label>
-              <input type="text" data-field="evening_cutoff" value="${b(this._config.evening_cutoff??"18:00")}" placeholder="18:00" />
+              <input type="text" data-field="evening_cutoff" value="${v(this._config.evening_cutoff??"18:00")}" placeholder="18:00" />
             </div>
             <div class="ed-field">
               <label class="ed-label">Nota orario esposizione</label>
-              <input type="text" data-field="pickup_deadline" value="${b(this._config.pickup_deadline??"entro le 06:00")}" />
+              <input type="text" data-field="pickup_deadline" value="${v(this._config.pickup_deadline??"entro le 06:00")}" />
             </div>
             <div class="ed-field">
               <label class="ed-label">Giorni in striscia</label>
@@ -880,10 +1096,10 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
         <div class="ed-group">
           <h4 class="ed-heading">Sezioni visibili</h4>
           <div class="ed-checks">
-            ${q.map(({key:t,label:r})=>`
+            ${J.map(({key:t,label:s})=>`
               <label class="ed-check">
                 <input type="checkbox" data-section="${t}" ${a.includes(t)?"checked":""} />
-                <span>${r}</span>
+                <span>${s}</span>
               </label>
             `).join("")}
           </div>
@@ -898,20 +1114,20 @@ function V(o){switch(o){case"leaf":return'<path d="M50 51 C42 51 39 58 43 65 C48
             </div>
           </div>
 
-          ${i.map((t,r)=>`
-            <div class="ed-type-card" data-type-idx="${r}">
+          ${i.map((t,s)=>`
+            <div class="ed-type-card" data-type-idx="${s}">
               <div class="ed-type-top">
-                <input type="color" data-wt-field="color" value="${b(y(t.color))}" title="Colore cassonetto" />
-                <input type="text" data-wt-field="label" value="${b(t.label)}" placeholder="Etichetta (es. Carta)" />
-                <input type="text" data-wt-field="match" value="${b(t.match)}" placeholder="Parole chiave (es. carta|paper)" />
+                <input type="color" data-wt-field="color" value="${v(y(t.color))}" title="Colore cassonetto" />
+                <input type="text" data-wt-field="label" value="${v(t.label)}" placeholder="Etichetta (es. Carta)" />
+                <input type="text" data-wt-field="match" value="${v(t.match)}" placeholder="Parole chiave (es. carta|paper)" />
                 <select data-wt-field="emblem" style="max-width:155px">
-                  ${te.map(s=>`<option value="${s.value}" ${t.emblem===s.value?"selected":""}>${s.label}</option>`).join("")}
+                  ${le.map(o=>`<option value="${o.value}" ${t.emblem===o.value?"selected":""}>${o.label}</option>`).join("")}
                 </select>
-                <button class="ed-btn danger" data-action="remove-type" data-idx="${r}" title="Rimuovi">\u2715</button>
+                <button class="ed-btn danger" data-action="remove-type" data-idx="${s}" title="Rimuovi">\u2715</button>
               </div>
-              <input type="text" data-wt-field="rules" value="${b(t.rules||"")}" placeholder="Cosa ci va? (opzionale)" />
+              <input type="text" data-wt-field="rules" value="${v(t.rules||"")}" placeholder="Cosa ci va? (opzionale)" />
             </div>
           `).join("")}
         </div>
       </div>
-    `,this._bindEvents(i,a)}_bindEvents(e,a){if(!this.shadowRoot)return;this.shadowRoot.querySelectorAll("[data-field]").forEach(t=>{t.addEventListener("change",()=>{let r=t.dataset.field,s={...this._config};t instanceof HTMLInputElement&&t.type==="checkbox"?s[r]=t.checked:t instanceof HTMLInputElement&&t.type==="number"?s[r]=Number(t.value)||7:s[r]=t.value,this._emit(s)})}),this.shadowRoot.querySelectorAll("[data-section]").forEach(t=>{t.addEventListener("change",()=>{let r=t.dataset.section,s=new Set(a);t.checked?s.add(r):s.delete(r);let c=q.map(n=>n.key).filter(n=>s.has(n));this._emit({...this._config,sections:c}),this._render()})});let i=(t,r=!0,s=!1)=>{this._emit({...this._config,override_defaults:r,waste_types:t},s)};this.shadowRoot.querySelectorAll("[data-type-idx]").forEach(t=>{let r=Number(t.dataset.typeIdx);t.querySelectorAll("[data-wt-field]").forEach(s=>{let c=s instanceof HTMLInputElement&&s.type==="color",n=c?"input":"change";s.addEventListener(n,()=>{let p=s.dataset.wtField,l=e.map((g,d)=>d===r?{...g,[p]:s.value}:{...g});i(l,!0,c)})})}),this.shadowRoot.querySelector("[data-action='add-type']")?.addEventListener("click",()=>{let t=[...e,{id:`custom_${Date.now()}`,match:"nuovo",label:"Nuova frazione",color:"#0EA5E9",emblem:"trash",rules:""}];i(t,!0),this._render()}),this.shadowRoot.querySelector("[data-action='reset-types']")?.addEventListener("click",()=>{let t={...this._config};delete t.waste_types,delete t.override_defaults,this._emit(t),this._render()}),this.shadowRoot.querySelectorAll("[data-action='remove-type']").forEach(t=>{t.addEventListener("click",()=>{let r=Number(t.dataset.idx),s=e.filter((c,n)=>n!==r);i(s,!0),this._render()})})}};customElements.get("another-waste-card")||customElements.define("another-waste-card",T);customElements.get("another-waste-card-editor")||customElements.define("another-waste-card-editor",A);var D=window;D.customCards=D.customCards||[];D.customCards.some(o=>o.type==="another-waste-card")||D.customCards.push({type:"another-waste-card",name:"Another Waste Card",description:"Card modulare per la raccolta differenziata basata su calendar.* (Waste Collection Schedule) con cassonetti SVG, colori personalizzabili e 4 viste.",preview:!0});console.info("%c ANOTHER-WASTE-CARD %c v0.1.0 ","color: white; background: #16A34A; font-weight: 700; border-radius: 4px 0 0 4px; padding: 2px 6px;","color: #eef1f6; background: #1c1f26; font-weight: 600; border-radius: 0 4px 4px 0; padding: 2px 6px;");
+    `,this._bindEvents(i,a)}_bindEvents(e,a){if(!this.shadowRoot)return;this.shadowRoot.querySelectorAll("[data-field]").forEach(t=>{t.addEventListener("change",()=>{let s=t.dataset.field,o={...this._config};t instanceof HTMLInputElement&&t.type==="checkbox"?o[s]=t.checked:t instanceof HTMLInputElement&&t.type==="number"?o[s]=Number(t.value)||7:o[s]=t.value,this._emit(o)})}),this.shadowRoot.querySelectorAll("[data-section]").forEach(t=>{t.addEventListener("change",()=>{let s=t.dataset.section,o=new Set(a);t.checked?o.add(s):o.delete(s);let l=J.map(n=>n.key).filter(n=>o.has(n));this._emit({...this._config,sections:l}),this._render()})});let i=(t,s=!0,o=!1)=>{this._emit({...this._config,override_defaults:s,waste_types:t},o)};this.shadowRoot.querySelectorAll("[data-type-idx]").forEach(t=>{let s=Number(t.dataset.typeIdx);t.querySelectorAll("[data-wt-field]").forEach(o=>{let l=o instanceof HTMLInputElement&&o.type==="color",n=l?"input":"change";o.addEventListener(n,()=>{let c=o.dataset.wtField,p=e.map((f,d)=>d===s?{...f,[c]:o.value}:{...f});i(p,!0,l)})})}),this.shadowRoot.querySelector("[data-action='add-type']")?.addEventListener("click",()=>{let t=[...e,{id:`custom_${Date.now()}`,match:"nuovo",label:"Nuova frazione",color:"#0EA5E9",emblem:"trash",rules:""}];i(t,!0),this._render()}),this.shadowRoot.querySelector("[data-action='reset-types']")?.addEventListener("click",()=>{let t={...this._config};delete t.waste_types,delete t.override_defaults,this._emit(t),this._render()}),this.shadowRoot.querySelectorAll("[data-action='remove-type']").forEach(t=>{t.addEventListener("click",()=>{let s=Number(t.dataset.idx),o=e.filter((l,n)=>n!==s);i(o,!0),this._render()})})}};customElements.get("another-waste-card")||customElements.define("another-waste-card",j);customElements.get("another-waste-card-editor")||customElements.define("another-waste-card-editor",P);customElements.get("another-waste-badge")||customElements.define("another-waste-badge",B);customElements.get("another-waste-badge-editor")||customElements.define("another-waste-badge-editor",N);var k=window;k.customCards=k.customCards||[];k.customCards.some(r=>r.type==="another-waste-card")||k.customCards.push({type:"another-waste-card",name:"Another Waste Card",description:"Card modulare per la raccolta differenziata basata su calendar.* (Waste Collection Schedule) con cassonetti SVG, colori personalizzabili e 4 viste.",preview:!0});k.customBadges=k.customBadges||[];k.customBadges.some(r=>r.type==="another-waste-badge")||k.customBadges.push({type:"another-waste-badge",name:"Another Waste Badge",description:"Badge di design per la barra superiore con cassonetti SVG e countdown automatico.",preview:!0});console.info("%c ANOTHER-WASTE-CARD %c v0.1.0 ","color: white; background: #16A34A; font-weight: 700; border-radius: 4px 0 0 4px; padding: 2px 6px;","color: #eef1f6; background: #1c1f26; font-weight: 600; border-radius: 0 4px 4px 0; padding: 2px 6px;");
